@@ -2,6 +2,8 @@
 #include "../include/engine/drawer.hpp"
 #include <cmath>
 
+
+
 int drCircle(SDL_Renderer * renderer, int x, int y, int radius)
 {
     int offsetx, offsety, d;
